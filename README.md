@@ -104,13 +104,6 @@ The interactive Power BI dashboard provides visual insights including:
 * Customer Segmentation
 * Shipping Method Analysis
 
-### Dashboard Preview
-
-*(Add a screenshot of your Power BI dashboard here)*
-
-```
-![Dashboard](dashboard/dashboard_preview.png)
-```
 
 ---
 
